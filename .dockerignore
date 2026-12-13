@@ -1,0 +1,13 @@
+# 构建上下文里不出现版本库、任何环境凭据与本地缓存
+.git
+.gitignore
+**/__pycache__/
+**/*.pyc
+**/.pytest_cache/
+venv/
+.idea/
+.env
+.env.*
+*.db
+# 嵌套的历史缓存残留目录（非本仓库代码）
+python-practice-demo/
